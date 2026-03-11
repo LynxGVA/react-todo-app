@@ -31,6 +31,7 @@ The application uses:
 
 ## Live Demo
 
+https://lynxgva.github.io/react-todo-app/
 
 
 ## Author
